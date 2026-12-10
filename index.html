@@ -189,7 +189,7 @@ figcaption{font-size:14px;color:var(--mute);margin-top:10px}
         <div class="stack">PyTorch, ONNX, NVIDIA Triton, Next.js, Firebase, Google Cloud</div>
         <a class="watch" href="https://youtu.be/-_Kg5nm-Kd4"><div>Watch the Artsifai walkthrough<span>How I built it, on YouTube</span></div></a>
       </div>
-      <figure class="s5"><div class="frame"><img src="img/art-editor.jpg" alt="Artsifai admin panel: style thumbnails such as Scandinavian Summer and Soft Sketch on the left, the stylised result on the right." width="920" height="660" loading="lazy"></div><figcaption>The admin panel, where each trained style is applied to a photo and checked.</figcaption></figure>
+      <figure class="s5"><div class="frame"><img src="img/art-checkout.jpg" alt="Artsifai checkout: a Scandinavian Summer poster of a customer photo, size Large 70 by 100 cm, 599 kronor, with Edit and Duplicate buttons, shipping, a discount code field and a Place Order button." width="834" height="770" loading="lazy"></div><figcaption>Checkout: the styled poster, size and price, ready to order.</figcaption></figure>
       <figure class="s7"><div class="frame arch-f"><div class="fig arch" id="arch" role="img" aria-label="Artsifai system design. The customer uses the Next.js storefront hosted on Vercel. It calls the Firebase backend on Google Cloud: Cloud Functions, which hand style-transfer jobs to the models on Cloud Run. Both write to Firestore for data and Firebase Storage for images, and the storefront reads from Firestore. Cloud Functions send email to the customer through SendGrid."></div></div><figcaption>System design, redrawn from my walkthrough video. The yellow route is a customer's photo on its way to the models.</figcaption></figure>
       <figure class="s12"><div class="frame"><img src="img/art-styles.jpg" alt="Internal style gallery: one reference sketch, then the same style applied to eight test photos." width="1425" height="176" loading="lazy"></div><figcaption>The internal tool I used to check every new style against a fixed set of test photos.</figcaption></figure>
     </div>
@@ -217,6 +217,26 @@ figcaption{font-size:14px;color:var(--mute);margin-top:10px}
         <li><b>2</b><div><h4>Second pass: skim</h4><p>Saved papers wait in a 24-hour review queue with the full PDF inline, so the backlog never grows.</p></div></li>
         <li><b>3</b><div><h4>Third pass: deep read</h4><p>Keepers move into projects with highlights, notes, a citation graph and BibTeX export.</p></div></li>
       </ol>
+    </div>
+  </article>
+
+  <article class="clip flip" id="arboair">
+    <div class="clip-h">
+      <div><h3>Arboair: every tree, measured from the air</h3><p class="sub">Technical architect and deep learning engineer, 2020–2021, at <a href="https://www.arboair.com/en">arboair.com</a></p></div>
+      <dl class="score"><div><dt>2 mo</dt><dd>from zero to paying customers</dd></div><div><dt>600M+</dt><dd>trees Arboair has analysed since 2019</dd></div></dl>
+    </div>
+    <div class="clip-b">
+      <div>
+        <p>Arboair turns drone and aircraft imagery into tree-level data for forest owners and cities: species, volume, health and damage such as spruce bark beetle attacks. I joined early as technical architect and helped build the platform that does it.</p>
+        <ul>
+          <li>Designed and ran the AWS infrastructure</li>
+          <li>Trained the deep learning models for tree-level analysis</li>
+          <li>Built the GIS services and the Mapbox map front end customers work in</li>
+        </ul>
+        <div class="stack">AWS, PyTorch, GIS, Mapbox</div>
+        <div class="go"><a href="https://www.arboair.com/en">arboair.com</a></div>
+      </div>
+      <figure><div class="frame"><img src="img/arboair-beetle.jpg" alt="Arboair bark beetle analysis on an aerial map: forest stands outlined in orange, individual attacked trees marked as red dots and clusters as pink circles." width="600" height="397" loading="lazy"></div><figcaption>A tree-by-tree bark beetle analysis, from arboair.com.</figcaption></figure>
     </div>
   </article>
 
